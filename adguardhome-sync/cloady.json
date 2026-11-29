@@ -1,6 +1,6 @@
 {
   "category": "Networking",
-  "version": "0.9.6",
+  "version": "0.10.1",
   "envSchema": {
     "ADGUARDHOME_SYNC_ORIGIN_URL": {
       "title": "Origin AdGuard Home URL",
