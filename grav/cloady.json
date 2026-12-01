@@ -1,6 +1,6 @@
 {
   "category": "CMS & Websites",
-  "version": "2.2.35",
+  "version": "2.2.36",
   "envSchema": {
     "TZ": {
       "title": "Timezone",
