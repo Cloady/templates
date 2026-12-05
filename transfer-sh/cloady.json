@@ -1,5 +1,6 @@
 {
   "category": "Storage",
   "version": "latest",
-  "hint": "File sharing from the command line with curl"
+  "hint": "File sharing from the command line with curl",
+  "icon": "./icon.png"
 }

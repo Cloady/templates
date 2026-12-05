@@ -1,5 +1,6 @@
 {
   "category": "Productivity",
   "version": "6.3.4",
-  "hint": "Collaborative online LaTeX editor"
+  "hint": "Collaborative online LaTeX editor",
+  "icon": "./icon.svg"
 }

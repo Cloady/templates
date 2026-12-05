@@ -1,5 +1,6 @@
 {
   "category": "AI & LLM",
   "version": "latest",
-  "hint": "Chat with local LLMs: Open WebUI plus Ollama"
+  "hint": "Chat with local LLMs: Open WebUI plus Ollama",
+  "icon": "./icon.svg"
 }
