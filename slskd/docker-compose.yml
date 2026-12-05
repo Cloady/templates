@@ -2,13 +2,15 @@ services:
   slskd:
     image: slskd/slskd:0.26.2
     environment:
-      SLSKD_USER: ${SLSKD_USER}
       SLSKD_CONFIG: /app/data/slskd.yml
-      SLSKD_PASSWORD: ${SLSKD_PASSWORD}
-      SLSKD_WEB_USER: ${SLSKD_WEB_USER}
       SLSKD_SHARED_DIR: /shared
-      SLSKD_WEB_PASSWORD: ${SLSKD_WEB_PASSWORD}
-      SLSKD_REMOTE_CONFIGURATION: ${SLSKD_REMOTE_CONFIGURATION}
+      SLSKD_DOWNLOADS_DIR: /downloads
+      SLSKD_INCOMPLETE_DIR: /incomplete
+      SLSKD_SLSK_USERNAME: ${SLSKD_USER}
+      SLSKD_SLSK_PASSWORD: ${SLSKD_PASSWORD}
+      SLSKD_USERNAME: ${SLSKD_WEB_USER:-slskd}
+      SLSKD_PASSWORD: ${SLSKD_WEB_PASSWORD}
+      SLSKD_REMOTE_CONFIGURATION: ${SLSKD_REMOTE_CONFIGURATION:-false}
     ports:
       - 5030
     volumes:
