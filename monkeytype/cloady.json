@@ -1,5 +1,6 @@
 {
   "category": "Productivity",
   "version": "latest",
-  "hint": "Minimalistic, customizable typing speed test"
+  "hint": "Minimalistic, customizable typing speed test",
+  "icon": "./icon.svg"
 }

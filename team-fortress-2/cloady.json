@@ -36,5 +36,6 @@
       "title": "Start map",
       "default": "ctf_2fort"
     }
-  }
+  },
+  "icon": "./icon.png"
 }

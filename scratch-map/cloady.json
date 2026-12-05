@@ -1,5 +1,6 @@
 {
   "category": "Productivity",
   "version": "latest",
-  "hint": "Track the places you've visited on a scratch-off map"
+  "hint": "Track the places you've visited on a scratch-off map",
+  "icon": "./icon.png"
 }

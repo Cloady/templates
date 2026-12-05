@@ -10,5 +10,6 @@
       "default": true,
       "description": "Enables the Space Age expansion. Players need it to join while it is on."
     }
-  }
+  },
+  "icon": "./icon.png"
 }

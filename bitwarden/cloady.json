@@ -1,5 +1,6 @@
 {
   "category": "Security",
   "version": "latest",
-  "hint": "Password manager server, official lite edition"
+  "hint": "Password manager server, official lite edition",
+  "icon": "./icon.svg"
 }
