@@ -26,6 +26,10 @@ services:
           memory: 128M
   seafile:
     image: seafileltd/seafile-mc:13.0.30
+    command:
+      - /bin/bash
+      - -c
+      - until python3 -c 'import socket; socket.create_connection(("db", 3306), 2)' 2>/dev/null; do sleep 2; done; exec /sbin/my_init -- /scripts/enterpoint.sh
     environment:
       SEAFILE_MYSQL_DB_HOST: db
       SEAFILE_MYSQL_DB_PORT: "3306"
