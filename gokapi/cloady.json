@@ -1,5 +1,6 @@
 {
   "category": "Storage",
   "version": "latest",
-  "hint": "File sharing with links that expire after downloads"
+  "hint": "File sharing with links that expire after downloads",
+  "icon": "./icon.png"
 }

@@ -9,5 +9,6 @@
     "GITSYNC_USERNAME": {
       "default": "gituser"
     }
-  }
+  },
+  "icon": "./icon.svg"
 }

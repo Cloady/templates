@@ -1,5 +1,6 @@
 {
   "category": "Media",
   "version": "latest",
-  "hint": "Media request system for Plex, Emby and Jellyfin"
+  "hint": "Media request system for Plex, Emby and Jellyfin",
+  "icon": "./icon.svg"
 }
