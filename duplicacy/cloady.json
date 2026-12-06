@@ -1,5 +1,6 @@
 {
   "category": "Storage",
   "version": "latest",
-  "hint": "Deduplicated, encrypted backups to cloud storage"
+  "hint": "Deduplicated, encrypted backups to cloud storage",
+  "icon": "./icon.png"
 }

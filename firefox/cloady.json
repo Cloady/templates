@@ -1,5 +1,6 @@
 {
   "category": "Desktops",
   "version": "latest",
-  "hint": "Remote web browser streamed to any device"
+  "hint": "Remote web browser streamed to any device",
+  "icon": "./icon.svg"
 }

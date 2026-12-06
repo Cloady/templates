@@ -42,5 +42,6 @@
       "generate": "password:24",
       "description": "For remote admin: /rconpassword followed by this password, then /rcon commands in the console."
     }
-  }
+  },
+  "icon": "./icon.png"
 }

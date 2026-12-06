@@ -1,5 +1,6 @@
 {
   "category": "Networking",
   "version": "latest",
-  "hint": "Manage reverse proxy hosts and SSL in a web UI"
+  "hint": "Manage reverse proxy hosts and SSL in a web UI",
+  "icon": "./icon.svg"
 }
