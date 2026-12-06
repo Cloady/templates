@@ -16,7 +16,7 @@ services:
           cpus: 0.25
           memory: 512M
   filerun:
-    image: filerun/filerun:8.4
+    image: filerun/filerun:latest
     environment:
       FR_DB_HOST: db
       FR_DB_NAME: your_filerun_database
