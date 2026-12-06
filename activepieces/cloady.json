@@ -1,6 +1,6 @@
 {
   "category": "Automation",
-  "version": "0.93.0",
+  "version": "0.94.0",
   "envSchema": {
     "AP_API_KEY": {
       "secret": true,

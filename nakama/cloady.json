@@ -55,5 +55,6 @@
       "secret": true,
       "generate": "password:32"
     }
-  }
+  },
+  "icon": "./icon.png"
 }
