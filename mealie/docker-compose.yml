@@ -7,7 +7,7 @@ services:
       PUID: "1000"
       BASE_URL: ${APP_PROTOCOL}://${PUBLIC_HOST}
       MAX_WORKERS: "1"
-      ALLOW_SIGNUP: ${MEALIE_ALLOW_SIGNUP}
+      ALLOW_SIGNUP: ${MEALIE_ALLOW_SIGNUP:-false}
       WEB_CONCURRENCY: "1"
     ports:
       - 9000
