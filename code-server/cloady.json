@@ -1,6 +1,6 @@
 {
   "category": "Developer Tools",
-  "version": "4.145.2",
+  "version": "4.146.0",
   "envSchema": {
     "TZ": {
       "title": "Timezone",

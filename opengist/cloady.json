@@ -12,5 +12,6 @@
     "OG_OIDC_DISCOVERY_URL": {
       "default": "https://sso.example.com"
     }
-  }
+  },
+  "icon": "./icon.svg"
 }
