@@ -7,7 +7,8 @@
       "generate": "password:32"
     },
     "HBOX_OPTIONS_ALLOW_REGISTRATION": {
-      "title": "Allow Users Registration"
+      "title": "Allow Users Registration",
+      "default": "true"
     }
   },
   "icon": "./icon.png"
