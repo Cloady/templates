@@ -1,13 +1,14 @@
 services:
   vikunja:
     image: vikunja/vikunja:2.8.0
+    user: "0:0"
     environment:
       VIKUNJA_DATABASE_HOST: vikunja-db
       VIKUNJA_DATABASE_TYPE: postgres
       VIKUNJA_DATABASE_USER: tipi
       VIKUNJA_DATABASE_DATABASE: vikunja
       VIKUNJA_DATABASE_PASSWORD: ${VIKUNJA_DB_PASSWORD}
-      VIKUNJA_SERVICE_JWTSECRET: ${VIKUNJA_SERVICE_SECRET}
+      VIKUNJA_SERVICE_SECRET: ${VIKUNJA_SERVICE_SECRET}
       VIKUNJA_SERVICE_PUBLICURL: ${APP_PROTOCOL}://${PUBLIC_HOST}/
     ports:
       - 3456
