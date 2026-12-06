@@ -1,5 +1,6 @@
 {
   "category": "Developer Tools",
   "version": "latest",
-  "hint": "Static code analysis for quality and security"
+  "hint": "Static code analysis for quality and security",
+  "icon": "./icon.svg"
 }

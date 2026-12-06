@@ -15,5 +15,6 @@
     "AUTHENTIK_SECRET_KEY": {
       "default": "authentiksupersecretkey"
     }
-  }
+  },
+  "icon": "./icon.svg"
 }

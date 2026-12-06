@@ -1,5 +1,6 @@
 {
   "category": "Productivity",
   "version": "latest",
-  "hint": "Goal-focused project management for small teams"
+  "hint": "Goal-focused project management for small teams",
+  "icon": "./icon.svg"
 }

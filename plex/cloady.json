@@ -1,5 +1,6 @@
 {
   "category": "Media",
   "version": "latest",
-  "hint": "Media server for your movies, shows and music"
+  "hint": "Media server for your movies, shows and music",
+  "icon": "./icon.svg"
 }
