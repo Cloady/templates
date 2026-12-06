@@ -1,6 +1,6 @@
 services:
   mind:
-    image: mrcas/mind:v1.5.2
+    image: mrcas/mind:v1.5.4
     environment:
       TZ: ${TZ}
     ports:
