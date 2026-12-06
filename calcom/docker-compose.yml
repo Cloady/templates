@@ -30,8 +30,8 @@ services:
     deploy:
       resources:
         reservations:
-          cpus: 0.25
-          memory: 256M
+          cpus: 0.5
+          memory: 1536M
   db-calcom:
     image: postgres:16.16
     expose:
