@@ -1,6 +1,6 @@
 {
   "category": "Productivity",
-  "version": "2.6.4",
+  "version": "2.7.2",
   "envSchema": {
     "DAILYTXT_SECRET_KEY": {
       "secret": true,
