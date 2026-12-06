@@ -1,5 +1,6 @@
 {
   "category": "Productivity",
   "version": "2025.3.178461",
-  "hint": "Issue tracker and project management for teams"
+  "hint": "Issue tracker and project management for teams",
+  "icon": "./icon.svg"
 }

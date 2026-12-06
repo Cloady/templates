@@ -1,5 +1,6 @@
 {
   "category": "Networking",
   "version": "latest",
-  "hint": "Track domains, registrars, DNS and SSL certificates"
+  "hint": "Track domains, registrars, DNS and SSL certificates",
+  "icon": "./icon.png"
 }
