@@ -43,5 +43,6 @@
     "CLICKHOUSE_PASSWORD": {
       "default": "frog"
     }
-  }
+  },
+  "icon": "./icon.svg"
 }

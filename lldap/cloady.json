@@ -1,5 +1,6 @@
 {
   "category": "Security",
   "version": "stable",
-  "hint": "Lightweight LDAP server with a simple admin UI"
+  "hint": "Lightweight LDAP server with a simple admin UI",
+  "icon": "./icon.svg"
 }

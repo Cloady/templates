@@ -1,5 +1,6 @@
 {
   "category": "Productivity",
   "version": "2.0.1",
-  "hint": "Document management with OCR and full-text search"
+  "hint": "Document management with OCR and full-text search",
+  "icon": "./icon.svg"
 }
