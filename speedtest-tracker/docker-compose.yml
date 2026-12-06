@@ -1,6 +1,6 @@
 services:
   speedtest-tracker:
-    image: lscr.io/linuxserver/speedtest-tracker:1.15.0
+    image: lscr.io/linuxserver/speedtest-tracker:1.15.2
     environment:
       TZ: ${TZ}
       PGID: "1000"
@@ -18,7 +18,6 @@ services:
       SPEEDTEST_SCHEDULE: ${SPEEDTEST_SCHEDULE}
     ports:
       - 80
-      - 443
     volumes:
       - config:/config
     deploy:
