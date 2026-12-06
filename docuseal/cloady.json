@@ -1,5 +1,6 @@
 {
   "category": "Productivity",
   "version": "latest",
-  "hint": "Create, fill and sign digital documents"
+  "hint": "Create, fill and sign digital documents",
+  "icon": "./icon.svg"
 }

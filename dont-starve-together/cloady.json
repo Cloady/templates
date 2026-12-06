@@ -54,5 +54,6 @@
       "title": "PvP",
       "default": false
     }
-  }
+  },
+  "icon": "./icon.png"
 }

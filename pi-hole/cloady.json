@@ -1,5 +1,6 @@
 {
   "category": "Networking",
   "version": "latest",
-  "hint": "Network-wide ad blocking via your own DNS"
+  "hint": "Network-wide ad blocking via your own DNS",
+  "icon": "./icon.svg"
 }

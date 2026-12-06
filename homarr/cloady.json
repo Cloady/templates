@@ -1,5 +1,6 @@
 {
   "category": "Productivity",
   "version": "latest",
-  "hint": "Customizable dashboard for your server and apps"
+  "hint": "Customizable dashboard for your server and apps",
+  "icon": "./icon.svg"
 }
