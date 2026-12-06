@@ -18,6 +18,10 @@
       "secret": true,
       "generate": "password:32"
     },
+    "MOVARY_APPLICATION_SECRET": {
+      "secret": true,
+      "generate": "hex:32"
+    },
     "MOVARY_PLEX_IDENTIFIER": {
       "secret": true,
       "generate": "password:32"
