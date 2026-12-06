@@ -1,6 +1,6 @@
 services:
   speedtest-tracker:
-    image: lscr.io/linuxserver/speedtest-tracker:1.15.2
+    image: lscr.io/linuxserver/speedtest-tracker:1.15.3
     environment:
       TZ: ${TZ}
       PGID: "1000"
