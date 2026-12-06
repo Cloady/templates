@@ -1,6 +1,6 @@
 services:
   drawio:
-    image: jgraph/drawio:32.6.10
+    image: jgraph/drawio:32.8.0
     ports:
       - 8080
     deploy:
