@@ -1,5 +1,6 @@
 {
   "category": "Security",
-  "version": "1.8.1",
-  "hint": "Crowdsourced intrusion detection and IP blocking"
+  "version": "1.8.2",
+  "hint": "Crowdsourced intrusion detection and IP blocking",
+  "icon": "./icon.svg"
 }

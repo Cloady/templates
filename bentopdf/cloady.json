@@ -1,5 +1,6 @@
 {
   "category": "Productivity",
   "version": "latest",
-  "hint": "Merge, split and convert PDFs in your browser"
+  "hint": "Merge, split and convert PDFs in your browser",
+  "icon": "./icon.svg"
 }

@@ -1,5 +1,6 @@
 {
   "category": "Media",
   "version": "1.8.2",
-  "hint": "Guest photo sharing for weddings and events"
+  "hint": "Guest photo sharing for weddings and events",
+  "icon": "./icon.png"
 }

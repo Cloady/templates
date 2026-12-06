@@ -31,5 +31,6 @@
       "secret": true,
       "generate": "password:24"
     }
-  }
+  },
+  "icon": "./icon.svg"
 }

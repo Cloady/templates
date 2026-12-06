@@ -1,5 +1,6 @@
 {
   "category": "CMS & Websites",
   "version": "8",
-  "hint": "Web stack running PHP-FPM behind Nginx"
+  "hint": "Web stack running PHP-FPM behind Nginx",
+  "icon": "./icon.svg"
 }
