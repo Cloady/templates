@@ -1,6 +1,6 @@
 services:
   jira:
-    image: atlassian/jira-core:11.3.13
+    image: atlassian/jira-core:11.3.14
     environment:
       VERBOSE_LOGS: "false"
       ATL_PROXY_NAME: jira.example.com
@@ -24,7 +24,7 @@ services:
           cpus: 0.25
           memory: 256M
   confluence:
-    image: atlassian/confluence:10.2.20
+    image: atlassian/confluence:10.2.22
     environment:
       VERBOSE_LOGS: "false"
       ATL_PROXY_NAME: confluence.example.com

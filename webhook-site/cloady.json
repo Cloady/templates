@@ -1,5 +1,6 @@
 {
   "category": "Developer Tools",
   "version": "latest",
-  "hint": "Inspect webhooks and HTTP requests with unique URLs"
+  "hint": "Inspect webhooks and HTTP requests with unique URLs",
+  "icon": "./icon.png"
 }

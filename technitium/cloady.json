@@ -1,5 +1,6 @@
 {
   "category": "Networking",
   "version": "latest",
-  "hint": "Authoritative and recursive DNS server with web UI"
+  "hint": "Authoritative and recursive DNS server with web UI",
+  "icon": "./icon.svg"
 }
