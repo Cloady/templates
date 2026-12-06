@@ -24,7 +24,7 @@
     },
     "POSTGRES_USERNAME": {
       "title": "POSTGRES_USERNAME",
-      "default": ""
+      "default": "calcom"
     },
     "MS_GRAPH_CLIENT_ID": {
       "title": "MS Graph Client ID. Used for the Office 365 / Outlook.com Ca"
@@ -55,8 +55,7 @@
     },
     "CALCOM_GOOGLE_API_CREDENTIALS": {
       "title": "Google API Credentials in JSON form. Used for the Google Cal",
-      "secret": true,
-      "generate": "password:24"
+      "secret": true
     },
     "PUBLIC_HOST": {
       "default": "${CLOADY_PRIMARY_HOST}"
