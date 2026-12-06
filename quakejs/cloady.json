@@ -15,5 +15,6 @@
       "description": "Optional: a URL to pak0.pk3 from your own Quake III Arena, fetched at start, or upload it on the console's Maps tab. Without it the server runs the demo: four stock maps, the pro maps and six bots; with it, all 31 maps and 32 bots.",
       "default": ""
     }
-  }
+  },
+  "icon": "./icon.png"
 }

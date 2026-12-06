@@ -1,5 +1,6 @@
 {
   "category": "CMS & Websites",
   "version": "latest",
-  "hint": "Web server with automatic HTTPS"
+  "hint": "Web server with automatic HTTPS",
+  "icon": "./icon.svg"
 }

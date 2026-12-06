@@ -1,5 +1,6 @@
 {
   "category": "Media",
   "version": "latest",
-  "hint": "Organizer for your adult video collection"
+  "hint": "Organizer for your adult video collection",
+  "icon": "./icon.svg"
 }

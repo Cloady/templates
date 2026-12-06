@@ -1,5 +1,6 @@
 {
   "category": "Networking",
   "version": "latest",
-  "hint": "Browser-based network speed test server"
+  "hint": "Browser-based network speed test server",
+  "icon": "./icon.svg"
 }

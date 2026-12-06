@@ -1,5 +1,6 @@
 {
   "category": "Communication",
   "version": "latest",
-  "hint": "Browser-based P2P video calls and meetings"
+  "hint": "Browser-based P2P video calls and meetings",
+  "icon": "./icon.png"
 }

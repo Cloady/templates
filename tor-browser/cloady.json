@@ -1,5 +1,6 @@
 {
   "category": "Desktops",
   "version": "latest",
-  "hint": "Anonymous browsing over Tor, streamed to any device"
+  "hint": "Anonymous browsing over Tor, streamed to any device",
+  "icon": "./icon.svg"
 }

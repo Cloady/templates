@@ -1,5 +1,6 @@
 {
   "category": "Media",
   "version": "4.3",
-  "hint": "Self-hosted music streaming server"
+  "hint": "Self-hosted music streaming server",
+  "icon": "./icon.svg"
 }
