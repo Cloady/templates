@@ -1,6 +1,6 @@
 {
   "category": "Networking",
-  "version": "10.6.106",
+  "version": "10.6.109",
   "hint": "Controller for managing UniFi network devices",
   "icon": "./icon.svg"
 }
