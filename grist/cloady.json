@@ -1,6 +1,6 @@
 {
   "category": "Productivity",
-  "version": "1.7.22",
+  "version": "1.7.23",
   "envSchema": {
     "APP_PROTOCOL": {
       "default": "https"
