@@ -6,10 +6,6 @@
       "title": "Timezone",
       "default": "UTC"
     },
-    "INTERNAL_IP": {
-      "title": "INTERNAL_IP",
-      "default": ""
-    },
     "CEDALO_MC_PASSWORD": {
       "title": "Cedalo Management Center Password",
       "secret": true,

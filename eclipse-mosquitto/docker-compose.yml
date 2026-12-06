@@ -2,10 +2,16 @@ services:
   eclipse-mosquitto:
     image: eclipse-mosquitto:2.0.23
     command:
-      - /dynsec-setup.sh
+      - /bin/sh
+      - /cloady/dynsec-setup.sh
       - /usr/sbin/mosquitto
       - -c
-      - /mosquitto/config/mosquitto.conf
+      - /cloady/mosquitto.conf
+    configs:
+      - source: mosquitto-conf
+        target: /cloady/mosquitto.conf
+      - source: dynsec-setup
+        target: /cloady/dynsec-setup.sh
     environment:
       TZ: ${TZ}
       MQTT_DYNSEC_ADMIN_USER: admin
@@ -15,7 +21,6 @@ services:
     volumes:
       - data:/mosquitto/data
       - config:/mosquitto/config
-      - dynsec-setup-sh:/dynsec-setup.sh
     deploy:
       resources:
         reservations:
@@ -28,24 +33,26 @@ services:
       CEDALO_MC_PASSWORD: ${CEDALO_MC_PASSWORD}
       CEDALO_MC_USERNAME: admin
       CEDALO_MC_BROKER_ID: mosquitto-broker
-      CEDALO_MC_BROKER_URL: mqtt://${INTERNAL_IP}:1883
+      CEDALO_MC_BROKER_URL: mqtt://eclipse-mosquitto:1883
       CEDALO_MC_BROKER_NAME: mosquitto-broker-2
       CEDALO_MC_BROKER_PASSWORD: ${MQTT_ADMIN_PASSWORD}
       CEDALO_MC_BROKER_USERNAME: admin
-    expose:
+    ports:
       - 8088
     deploy:
       resources:
         reservations:
           cpus: 0.25
           memory: 256M
+configs:
+  mosquitto-conf:
+    file: ./configs/mosquitto.conf
+  dynsec-setup:
+    file: ./configs/dynsec-setup.sh
 volumes:
   data:
     driver_opts:
       size: 2Gi
   config:
-    driver_opts:
-      size: 256Mi
-  dynsec-setup-sh:
     driver_opts:
       size: 256Mi
