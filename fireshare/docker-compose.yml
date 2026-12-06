@@ -1,6 +1,6 @@
 services:
   fireshare:
-    image: shaneisrael/fireshare:1.9.6
+    image: shaneisrael/fireshare:1.9.8
     environment:
       PGID: "1000"
       PUID: "1000"
