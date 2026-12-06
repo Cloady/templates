@@ -2,7 +2,7 @@
   "category": "Game Servers",
   "name": "Factorio",
   "hint": "Factorio headless multiplayer server",
-  "version": "2.1.25",
+  "version": "2.1.26",
   "envSchema": {
     "DLC_SPACE_AGE": {
       "type": "boolean",

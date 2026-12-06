@@ -8,7 +8,7 @@ import { basename, join, resolve } from "node:path";
 const dir = resolve(process.argv[2] ?? ".");
 const slug = basename(dir);
 const project = `ci-${slug}`.toLowerCase().replace(/[^a-z0-9_-]/g, "-");
-const host = "localhost";
+const host = "smoke.cloady.test";
 const waitMs = Number(process.env.SMOKE_WAIT_SECONDS ?? 600) * 1000;
 const STABLE_MS = 30_000;
 const MAX_RESTARTS = 5;

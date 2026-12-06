@@ -1,6 +1,6 @@
 services:
   immich:
-    image: ghcr.io/immich-app/immich-server:v3.0.1
+    image: ghcr.io/immich-app/immich-server:v3.4.2
     environment:
       NODE_ENV: production
       JWT_SECRET: ${JWT_SECRET}
@@ -18,7 +18,7 @@ services:
       resources:
         reservations:
           cpus: 0.25
-          memory: 256M
+          memory: 1536M
   immich-db:
     image: ghcr.io/immich-app/postgres:14-vectorchord0.3.0-pgvectors0.2.0
     expose:
@@ -46,7 +46,7 @@ services:
           cpus: 0.1
           memory: 128M
   immich-machine-learning:
-    image: ghcr.io/immich-app/immich-machine-learning:v3.0.1
+    image: ghcr.io/immich-app/immich-machine-learning:v3.4.2
     expose:
       - 3003
     environment:

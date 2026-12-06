@@ -1,14 +1,10 @@
 {
   "category": "Databases",
-  "version": "2.0.22",
+  "version": "2.0.23",
   "envSchema": {
     "TZ": {
       "title": "Timezone",
       "default": "UTC"
-    },
-    "INTERNAL_IP": {
-      "title": "INTERNAL_IP",
-      "default": ""
     },
     "CEDALO_MC_PASSWORD": {
       "title": "Cedalo Management Center Password",

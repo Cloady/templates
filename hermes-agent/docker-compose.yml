@@ -1,6 +1,6 @@
 services:
   hermes:
-    image: nousresearch/hermes-agent:v0.23.5
+    image: nousresearch/hermes-agent:v0.23.6
     command:
       - gateway
       - run

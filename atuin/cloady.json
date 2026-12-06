@@ -1,6 +1,6 @@
 {
   "category": "Developer Tools",
-  "version": "18.25.1",
+  "version": "18.26.0",
   "envSchema": {
     "ATUIN_DB_PASSWORD": {
       "secret": true,
