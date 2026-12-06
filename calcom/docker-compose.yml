@@ -6,9 +6,9 @@ services:
       NODE_ENV: production
       EMAIL_FROM: ${EMAIL_FROM}
       POSTGRES_DB: calcom
-      DATABASE_URL: postgresql://${POSTGRES_USERNAME}:${POSTGRES_PASSWORD}@db-calcom/calcom
+      DATABASE_URL: postgresql://${POSTGRES_USERNAME:-postgres}:${POSTGRES_PASSWORD}@db-calcom/calcom
       DATABASE_HOST: db-calcom
-      POSTGRES_USER: ${POSTGRES_USERNAME}
+      POSTGRES_USER: ${POSTGRES_USERNAME:-postgres}
       ZOOM_CLIENT_ID: ${ZOOM_CLIENT_ID}
       NEXTAUTH_SECRET: ${CALCOM_NEXTAUTH_SECRET}
       EMAIL_SERVER_HOST: ${EMAIL_SERVER_HOST}
@@ -18,7 +18,7 @@ services:
       MS_GRAPH_CLIENT_ID: ${MS_GRAPH_CLIENT_ID}
       STRIPE_PRIVATE_KEY: '""'
       ZOOM_CLIENT_SECRET: ${ZOOM_CLIENT_SECRET}
-      DATABASE_DIRECT_URL: postgresql://${POSTGRES_USERNAME}:${POSTGRES_PASSWORD}@db-calcom/calcom
+      DATABASE_DIRECT_URL: postgresql://${POSTGRES_USERNAME:-postgres}:${POSTGRES_PASSWORD}@db-calcom/calcom
       EMAIL_SERVER_PASSWORD: ${EMAIL_SERVER_PASSWORD}
       GOOGLE_API_CREDENTIALS: ${CALCOM_GOOGLE_API_CREDENTIALS}
       MS_GRAPH_CLIENT_SECRET: ${MS_GRAPH_CLIENT_SECRET}
@@ -38,7 +38,7 @@ services:
       - 5432
     environment:
       POSTGRES_DB: calcom
-      POSTGRES_USER: ${POSTGRES_USERNAME}
+      POSTGRES_USER: ${POSTGRES_USERNAME:-postgres}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
       PGDATA: /var/lib/postgresql/data/pgdata
     volumes:
