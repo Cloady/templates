@@ -11,7 +11,8 @@
       "default": "https"
     },
     "MEALIE_ALLOW_SIGNUP": {
-      "title": "Allow user registration"
+      "title": "Allow user registration",
+      "default": "false"
     },
     "PUBLIC_HOST": {
       "default": "${CLOADY_PRIMARY_HOST}"
