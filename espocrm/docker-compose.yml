@@ -1,6 +1,6 @@
 services:
   espocrm:
-    image: espocrm/espocrm:10.1.4
+    image: espocrm/espocrm:10.1.5
     environment:
       ESPOCRM_DATABASE_HOST: espocrm-db
       ESPOCRM_DATABASE_NAME: espocrm
@@ -24,7 +24,7 @@ services:
           cpus: 0.25
           memory: 512M
   espocrm-db:
-    image: mariadb:12.3.3
+    image: mariadb:12.3.4
     environment:
       MARIADB_DATABASE: espocrm
       MARIADB_USER: espocrm
