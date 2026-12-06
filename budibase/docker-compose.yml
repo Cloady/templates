@@ -8,8 +8,8 @@ services:
     deploy:
       resources:
         reservations:
-          cpus: 0.25
-          memory: 256M
+          cpus: 1
+          memory: 2G
 volumes:
   data:
     driver_opts:
