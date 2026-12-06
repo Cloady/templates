@@ -1,5 +1,6 @@
 {
   "category": "CMS & Websites",
   "version": "latest",
-  "hint": "Q&A platform for communities and teams"
+  "hint": "Q&A platform for communities and teams",
+  "icon": "./icon.svg"
 }

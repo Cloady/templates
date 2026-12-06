@@ -1,6 +1,6 @@
 {
   "category": "Automation",
-  "version": "2026.9.1",
+  "version": "2026.11.1",
   "envSchema": {
     "TZ": {
       "title": "Timezone",
@@ -16,7 +16,7 @@
     },
     "ESPHOME_USERNAME": {
       "title": "Username",
-      "default": ""
+      "default": "admin"
     }
   },
   "icon": "./icon.png"
