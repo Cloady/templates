@@ -1,5 +1,6 @@
 {
   "category": "Analytics",
   "version": "5",
-  "hint": "Web analytics platform, a Google Analytics alternative"
+  "hint": "Web analytics platform, a Google Analytics alternative",
+  "icon": "./icon.svg"
 }

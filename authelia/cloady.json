@@ -1,5 +1,6 @@
 {
   "category": "Security",
   "version": "latest",
-  "hint": "Single sign-on and 2FA portal for reverse proxies"
+  "hint": "Single sign-on and 2FA portal for reverse proxies",
+  "icon": "./icon.svg"
 }
