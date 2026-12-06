@@ -1,16 +1,12 @@
 services:
   mirotalk:
     image: mirotalk/p2p:latest
+    environment:
+      JWT_KEY: ${MIROTALK_JWT_KEY}
     ports:
       - 3000
-    volumes:
-      - env:/src/.env:ro
     deploy:
       resources:
         reservations:
           cpus: 0.25
           memory: 256M
-volumes:
-  env:
-    driver_opts:
-      size: 2Gi

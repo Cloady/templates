@@ -1,6 +1,6 @@
 services:
   luanti:
-    image: ghcr.io/luanti-org/luanti:5.18.0
+    image: ghcr.io/luanti-org/luanti:5.18.1
     entrypoint:
       - /bin/sh
       - /cloady/entrypoint.sh

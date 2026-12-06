@@ -1,6 +1,8 @@
 services:
   budibase:
-    image: budibase/budibase:3.41.3
+    image: budibase/budibase:v3.51.0
+    environment:
+      AWS_REGION: us-east-1
     ports:
       - 80
     volumes:
@@ -8,8 +10,8 @@ services:
     deploy:
       resources:
         reservations:
-          cpus: 0.25
-          memory: 256M
+          cpus: 1
+          memory: 4G
 volumes:
   data:
     driver_opts:
