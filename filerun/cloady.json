@@ -1,6 +1,6 @@
 {
   "category": "Storage",
-  "version": "8.4",
+  "version": "latest",
   "hint": "File sync and sharing with a Drive-style interface",
   "icon": "./icon.svg"
 }
