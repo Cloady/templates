@@ -18,7 +18,6 @@ services:
       SPEEDTEST_SCHEDULE: ${SPEEDTEST_SCHEDULE}
     ports:
       - 80
-      - 443
     volumes:
       - config:/config
     deploy:
