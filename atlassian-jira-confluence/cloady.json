@@ -12,5 +12,6 @@
     "PG_USER": {
       "default": "jira"
     }
-  }
+  },
+  "icon": "./icon.svg"
 }

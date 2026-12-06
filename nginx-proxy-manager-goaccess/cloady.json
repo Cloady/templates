@@ -1,5 +1,6 @@
 {
   "category": "Analytics",
   "version": "latest",
-  "hint": "Web traffic analytics from Nginx Proxy Manager logs"
+  "hint": "Web traffic analytics from Nginx Proxy Manager logs",
+  "icon": "./icon.svg"
 }
