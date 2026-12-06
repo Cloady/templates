@@ -2,7 +2,7 @@
   "category": "Storage",
   "name": "Seafile",
   "hint": "File sync and share with libraries, versioning and desktop clients",
-  "version": "13.0.28",
+  "version": "13.0.30",
   "envSchema": {
     "INIT_SEAFILE_ADMIN_EMAIL": {
       "title": "Admin email",
