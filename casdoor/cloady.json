@@ -2,5 +2,11 @@
   "category": "Security",
   "version": "4.15.0",
   "hint": "Identity and SSO platform with OAuth, OIDC and SAML",
+  "envSchema": {
+    "CASDOOR_DB_PASSWORD": {
+      "secret": true,
+      "generate": "password:32"
+    }
+  },
   "icon": "./icon.png"
 }
