@@ -1,5 +1,6 @@
 {
   "category": "Security",
   "version": "latest",
-  "hint": "Vulnerability assessment scanner by Tenable"
+  "hint": "Vulnerability assessment scanner by Tenable",
+  "icon": "./icon.svg"
 }

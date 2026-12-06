@@ -1,5 +1,6 @@
 {
   "category": "Media",
   "version": "latest",
-  "hint": "Upload, organize and share your memes"
+  "hint": "Upload, organize and share your memes",
+  "icon": "./icon.png"
 }

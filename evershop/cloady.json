@@ -1,5 +1,6 @@
 {
   "category": "CMS & Websites",
   "version": "latest",
-  "hint": "E-commerce platform for running an online store"
+  "hint": "E-commerce platform for running an online store",
+  "icon": "./icon.png"
 }
