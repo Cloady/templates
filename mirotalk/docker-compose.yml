@@ -1,6 +1,8 @@
 services:
   mirotalk:
     image: mirotalk/p2p:latest
+    environment:
+      JWT_KEY: ${MIROTALK_JWT_KEY}
     ports:
       - 3000
     deploy:
