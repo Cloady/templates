@@ -1,5 +1,6 @@
 {
   "category": "Productivity",
   "version": "latest",
-  "hint": "Start page for your server's apps and bookmarks"
+  "hint": "Start page for your server's apps and bookmarks",
+  "icon": "./icon.png"
 }

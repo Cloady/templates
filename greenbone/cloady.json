@@ -1,5 +1,6 @@
 {
   "category": "Security",
   "version": "latest",
-  "hint": "Vulnerability scanner built on OpenVAS"
+  "hint": "Vulnerability scanner built on OpenVAS",
+  "icon": "./icon.svg"
 }
