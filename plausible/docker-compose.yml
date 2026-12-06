@@ -28,8 +28,8 @@ services:
           cpus: 0.25
           memory: 1G
   plausible:
-    image: ghcr.io/plausible/community-edition:v3.2.1
-    command: /entrypoint.sh db createdb && /entrypoint.sh db migrate && /entrypoint.sh run
+    image: ghcr.io/plausible/community-edition:v3.2.2
+    command: sh -c "/entrypoint.sh db createdb && /entrypoint.sh db migrate && /entrypoint.sh run"
     environment:
       TMPDIR: /var/lib/plausible/tmp
       BASE_URL: ${PUBLIC_URL}

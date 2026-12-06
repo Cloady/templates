@@ -1,6 +1,6 @@
 {
   "category": "Monitoring",
-  "version": "1.15.0",
+  "version": "1.15.2",
   "envSchema": {
     "TZ": {
       "title": "Timezone",
@@ -9,7 +9,7 @@
     "SPEEDTEST_APP_KEY": {
       "title": "Application Key",
       "secret": true,
-      "generate": "password:24"
+      "generate": "password:32"
     },
     "SPEEDTEST_SERVERS": {
       "title": "Speedtest Servers (comma-separated IDs)",

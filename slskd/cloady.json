@@ -11,7 +11,8 @@
       "generate": "password:24"
     },
     "SLSKD_WEB_USER": {
-      "title": "WebUI username"
+      "title": "WebUI username",
+      "default": "slskd"
     },
     "SLSKD_WEB_PASSWORD": {
       "title": "WebUI password",
@@ -19,7 +20,8 @@
       "generate": "password:24"
     },
     "SLSKD_REMOTE_CONFIGURATION": {
-      "title": "Allow remote configuration"
+      "title": "Allow remote configuration",
+      "default": "false"
     }
   },
   "icon": "./icon.png"

@@ -1,6 +1,6 @@
 services:
   esphome:
-    image: ghcr.io/esphome/esphome:2026.11.1
+    image: ghcr.io/esphome/esphome:2026.11.2
     environment:
       TZ: ${TZ}
       PASSWORD: ${ESPHOME_PASSWORD}

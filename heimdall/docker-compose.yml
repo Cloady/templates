@@ -1,6 +1,6 @@
 services:
   heimdall:
-    image: lscr.io/linuxserver/heimdall:2.8.4
+    image: lscr.io/linuxserver/heimdall:2.8.5
     environment:
       TZ: ${TZ}
       PGID: "1000"

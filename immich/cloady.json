@@ -1,6 +1,6 @@
 {
   "category": "Media",
-  "version": "3.0.1",
+  "version": "3.4.2",
   "envSchema": {
     "JWT_SECRET": {
       "secret": true,
