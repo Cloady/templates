@@ -1,6 +1,6 @@
 services:
   httpd:
-    image: httpd:2.4.71
+    image: httpd:2.4.72
     ports:
       - 80
     volumes:
