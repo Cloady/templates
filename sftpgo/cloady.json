@@ -14,7 +14,8 @@
       "generate": "password:24"
     },
     "SFTPGO_ADMIN_USERNAME": {
-      "title": "Web Admin User"
+      "title": "Web Admin User",
+      "default": "admin"
     },
     "SFTPGO_DATABASE_PASSWORD": {
       "secret": true,
