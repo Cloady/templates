@@ -1,0 +1,43 @@
+{
+  "category": "Game Servers",
+  "name": "Palworld",
+  "hint": "Palworld dedicated server on an IPv4 address of its own, with nightly save backups",
+  "version": "2.8.1",
+  "type": "dedicated",
+  "envSchema": {
+    "SERVER_NAME": {
+      "title": "Server name",
+      "default": "A Cloady Palworld server",
+      "description": "Players join from Join Multiplayer Game with the app's address and port 8211. The first start downloads the server, about 4 GB."
+    },
+    "SERVER_DESCRIPTION": {
+      "title": "Server description",
+      "default": ""
+    },
+    "SERVER_PASSWORD": {
+      "title": "Server password",
+      "secret": true,
+      "generate": "password:12",
+      "description": "Players type it when joining. Clear it for an open server."
+    },
+    "ADMIN_PASSWORD": {
+      "title": "Admin password",
+      "secret": true,
+      "generate": "password:16",
+      "description": "Type /AdminPassword followed by it in the game's chat to become an admin."
+    },
+    "PLAYERS": {
+      "title": "Max players",
+      "type": "number",
+      "default": 16,
+      "description": "Up to 32."
+    },
+    "COMMUNITY": {
+      "title": "List in community servers",
+      "type": "boolean",
+      "default": false,
+      "description": "Shows the server in the game's community server list. Keep a server password when it's on."
+    }
+  },
+  "icon": "./icon.png"
+}

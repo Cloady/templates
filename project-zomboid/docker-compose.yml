@@ -1,0 +1,33 @@
+services:
+  project-zomboid:
+    image: danixu86/project-zomboid-dedicated-server:42.23-release
+    environment:
+      SERVERNAME: ${WORLD_NAME}
+      DISPLAYNAME: ${SERVER_NAME}
+      ADMINUSERNAME: admin
+      ADMINPASSWORD: ${ADMIN_PASSWORD}
+      PASSWORD: ${SERVER_PASSWORD}
+      PUBLIC: ${PUBLIC}
+      SERVERPRESET: ${PRESET}
+      MEMORY: ${MEMORY}
+      WORKSHOP_IDS: ${WORKSHOP_IDS}
+      MOD_IDS: ${MOD_IDS}
+      LANG: en_US.UTF-8
+    ports:
+      - 16261/udp
+      - 16262/udp
+    volumes:
+      - data:/home/steam/Zomboid
+      - workshop:/home/steam/pz-dedicated/steamapps/workshop
+    deploy:
+      resources:
+        reservations:
+          cpus: 2
+          memory: 6G
+volumes:
+  data:
+    driver_opts:
+      size: 8Gi
+  workshop:
+    driver_opts:
+      size: 4Gi

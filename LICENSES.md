@@ -18,3 +18,11 @@ The icons in `qinglong`, `chromium`, `brave`, `microsoft-edge`, `sillytavern`, `
 `opencode` come from Dashboard Icons (https://github.com/homarr-labs/dashboard-icons, Apache
 License 2.0), and the icon in `komari` is the project's own (https://github.com/komari-monitor,
 MIT); the logos remain trademarks of their owners.
+
+The icons in `9router` and `new-api` come from Dashboard Icons (https://github.com/homarr-labs/dashboard-icons,
+Apache License 2.0); the icon in `omniroute` is the project's own (https://github.com/cheaper-inference/OmniRoute,
+MIT), and the icon in `waha` is the project's robot logo (https://waha.devlike.pro); the logos remain
+trademarks of their owners.
+
+The icons in `terraria`, `palworld`, `satisfactory` and `project-zomboid` come from Dashboard Icons
+(https://github.com/homarr-labs/dashboard-icons, Apache License 2.0); the logos remain trademarks of their owners.

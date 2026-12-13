@@ -1,0 +1,42 @@
+{
+  "category": "AI & LLM",
+  "name": "OmniRoute",
+  "hint": "AI gateway that routes one OpenAI-compatible endpoint across many providers",
+  "version": "3.8.55",
+  "envSchema": {
+    "INITIAL_PASSWORD": {
+      "title": "Dashboard password",
+      "secret": true,
+      "generate": "password:24",
+      "description": "Sign in to the dashboard with this password. Requests to /v1 need an API key you create there."
+    },
+    "JWT_SECRET": {
+      "title": "Session secret",
+      "secret": true,
+      "generate": "hex:48"
+    },
+    "API_KEY_SECRET": {
+      "title": "API key secret",
+      "secret": true,
+      "generate": "hex:32",
+      "description": "Signs the API keys you create in the dashboard. Changing it invalidates every key."
+    },
+    "STORAGE_ENCRYPTION_KEY": {
+      "title": "Storage encryption key",
+      "secret": true,
+      "generate": "hex:32",
+      "description": "Encrypts the provider keys you save. Never change or remove it, or the saved keys can't be read and the app won't start."
+    },
+    "OMNIROUTE_MEMORY_MB": {
+      "type": "number",
+      "title": "Memory for the server (MB)",
+      "default": 512,
+      "description": "Node's heap size. Keep it about half the app's memory: raise both together."
+    },
+    "PUBLIC_URL": {
+      "title": "Public URL",
+      "default": "${CLOADY_PRIMARY_URL}"
+    }
+  },
+  "icon": "./icon.svg"
+}

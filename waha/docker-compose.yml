@@ -1,0 +1,33 @@
+services:
+  waha:
+    image: devlikeapro/waha:gows-2026.11.1
+    environment:
+      WHATSAPP_DEFAULT_ENGINE: GOWS
+      WAHA_API_KEY: ${WAHA_API_KEY}
+      WAHA_DASHBOARD_USERNAME: ${WAHA_USERNAME}
+      WAHA_DASHBOARD_PASSWORD: ${WAHA_PASSWORD}
+      WHATSAPP_SWAGGER_USERNAME: ${WAHA_USERNAME}
+      WHATSAPP_SWAGGER_PASSWORD: ${WAHA_PASSWORD}
+      WAHA_BASE_URL: ${PUBLIC_URL}
+      WAHA_MEDIA_STORAGE: LOCAL
+      WHATSAPP_FILES_FOLDER: /app/.media
+      WHATSAPP_FILES_LIFETIME: "604800"
+      WAHA_PRINT_QR: "False"
+      MALLOC_ARENA_MAX: "2"
+    ports:
+      - 3000
+    volumes:
+      - sessions:/app/.sessions
+      - media:/app/.media
+    deploy:
+      resources:
+        reservations:
+          cpus: 0.25
+          memory: 1G
+volumes:
+  sessions:
+    driver_opts:
+      size: 1Gi
+  media:
+    driver_opts:
+      size: 2Gi

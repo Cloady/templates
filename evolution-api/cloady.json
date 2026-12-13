@@ -1,0 +1,24 @@
+{
+  "category": "Communication",
+  "name": "Evolution API",
+  "hint": "Unofficial WhatsApp HTTP API with a manager UI and webhooks",
+  "version": "2.3.8",
+  "envSchema": {
+    "AUTHENTICATION_API_KEY": {
+      "title": "API key",
+      "secret": true,
+      "generate": "hex:32",
+      "description": "Sign in at /manager with this key, and send it in the apikey header of API calls."
+    },
+    "POSTGRES_PASSWORD": {
+      "title": "Database password",
+      "secret": true,
+      "generate": "password:24"
+    },
+    "PUBLIC_URL": {
+      "title": "Public URL",
+      "default": "${CLOADY_PRIMARY_URL}",
+      "description": "Sent to your webhooks as server_url."
+    }
+  }
+}

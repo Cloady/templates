@@ -1,0 +1,26 @@
+{
+  "category": "AI & LLM",
+  "name": "9Router",
+  "hint": "Routes AI coding tools to 40+ model providers with automatic fallback",
+  "version": "0.6.1",
+  "envSchema": {
+    "INITIAL_PASSWORD": {
+      "title": "Dashboard password",
+      "secret": true,
+      "generate": "password:24",
+      "description": "Sign in at /dashboard with this password. Once you change it there, this variable no longer applies."
+    },
+    "JWT_SECRET": {
+      "title": "Session secret",
+      "secret": true,
+      "generate": "hex:32"
+    },
+    "API_KEY_SECRET": {
+      "title": "API key secret",
+      "secret": true,
+      "generate": "hex:32",
+      "description": "Signs the API keys you create in the dashboard. Changing it invalidates every key."
+    }
+  },
+  "icon": "./icon.png"
+}

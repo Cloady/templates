@@ -1,0 +1,23 @@
+services:
+  new-api:
+    image: calciumion/new-api:v1.0.0-rc.52
+    environment:
+      SESSION_SECRET: ${SESSION_SECRET}
+      SESSION_COOKIE_SECURE: "true"
+      SESSION_COOKIE_TRUSTED_URL: ${TRUSTED_URLS}
+      ERROR_LOG_ENABLED: "true"
+      BATCH_UPDATE_ENABLED: "true"
+      TZ: UTC
+    ports:
+      - 3000
+    volumes:
+      - data:/data
+    deploy:
+      resources:
+        reservations:
+          cpus: 0.25
+          memory: 256M
+volumes:
+  data:
+    driver_opts:
+      size: 1Gi

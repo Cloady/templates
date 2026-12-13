@@ -1,0 +1,26 @@
+services:
+  omniroute:
+    image: cheaperinference/omniroute:3.8.55
+    environment:
+      DATA_DIR: /app/data
+      PORT: "20128"
+      REQUIRE_API_KEY: "true"
+      OMNIROUTE_MEMORY_MB: ${OMNIROUTE_MEMORY_MB}
+      INITIAL_PASSWORD: ${INITIAL_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET}
+      API_KEY_SECRET: ${API_KEY_SECRET}
+      STORAGE_ENCRYPTION_KEY: ${STORAGE_ENCRYPTION_KEY}
+      NEXT_PUBLIC_BASE_URL: ${PUBLIC_URL}
+    ports:
+      - 20128
+    volumes:
+      - data:/app/data
+    deploy:
+      resources:
+        reservations:
+          cpus: 0.5
+          memory: 1G
+volumes:
+  data:
+    driver_opts:
+      size: 2Gi
