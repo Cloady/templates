@@ -1,0 +1,20 @@
+{
+  "category": "Desktops",
+  "name": "Microsoft Edge",
+  "hint": "Remote Microsoft Edge browser streamed to any device",
+  "version": "latest",
+  "envSchema": {
+    "EDGE_USER": {
+      "title": "Username",
+      "default": "admin",
+      "description": "The browser page asks for this name and the password below."
+    },
+    "EDGE_PASSWORD": {
+      "title": "Password",
+      "secret": true,
+      "generate": "password:24",
+      "description": "Anyone who signs in also gets the session's terminal, which has root inside the container, so keep it private."
+    }
+  },
+  "icon": "./icon.svg"
+}

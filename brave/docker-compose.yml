@@ -1,0 +1,23 @@
+services:
+  brave:
+    image: lscr.io/linuxserver/brave:latest
+    environment:
+      TZ: Etc/UTC
+      PGID: "1000"
+      PUID: "1000"
+      CUSTOM_USER: ${BRAVE_USER}
+      PASSWORD: ${BRAVE_PASSWORD}
+      BRAVE_CLI: "--disable-dev-shm-usage"
+    ports:
+      - 3000
+    volumes:
+      - config:/config
+    deploy:
+      resources:
+        reservations:
+          cpus: 0.25
+          memory: 1G
+volumes:
+  config:
+    driver_opts:
+      size: 2Gi

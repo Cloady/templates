@@ -13,3 +13,8 @@ Cloady's own additions (sidecar files, tuning) are MIT.
 The icons in `ubuntu-desktop`, `fedora-desktop`, `debian-desktop`, `arch-desktop` and
 `alpine-desktop` come from Simple Icons (https://simpleicons.org, CC0 1.0); the logos
 remain trademarks of their owners.
+
+The icons in `qinglong`, `chromium`, `brave`, `microsoft-edge`, `sillytavern`, `openlist` and
+`opencode` come from Dashboard Icons (https://github.com/homarr-labs/dashboard-icons, Apache
+License 2.0), and the icon in `komari` is the project's own (https://github.com/komari-monitor,
+MIT); the logos remain trademarks of their owners.

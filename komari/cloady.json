@@ -1,0 +1,7 @@
+{
+  "category": "Monitoring",
+  "name": "Komari",
+  "hint": "Lightweight server monitoring with agents and a status page",
+  "version": "1.6.2",
+  "icon": "./icon.png"
+}
