@@ -1,6 +1,6 @@
 services:
   adguardhome-sync:
-    image: ghcr.io/bakito/adguardhome-sync:v0.10.2
+    image: ghcr.io/bakito/adguardhome-sync:v0.10.3
     command: run
     environment:
       CRON: ${ADGUARDHOME_SYNC_CRON}
