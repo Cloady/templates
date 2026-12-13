@@ -35,7 +35,7 @@ services:
           cpus: 0.1
           memory: 256M
   hoarder-meilisearch:
-    image: getmeili/meilisearch:v1.58
+    image: getmeili/meilisearch:v1.59
     expose:
       - 7700
     environment:
