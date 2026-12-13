@@ -1,0 +1,30 @@
+{
+  "category": "Communication",
+  "name": "WAHA",
+  "hint": "Unofficial WhatsApp HTTP API with a dashboard, on the GOWS engine",
+  "version": "2026.11.1",
+  "envSchema": {
+    "WAHA_USERNAME": {
+      "title": "Dashboard username",
+      "default": "admin",
+      "description": "Sign in at /dashboard and at the API docs on / with this name and the password below."
+    },
+    "WAHA_PASSWORD": {
+      "title": "Dashboard password",
+      "secret": true,
+      "generate": "password:24"
+    },
+    "WAHA_API_KEY": {
+      "title": "API key",
+      "secret": true,
+      "generate": "hex:16",
+      "description": "Send it in the X-Api-Key header of API calls, and enter it in the dashboard when it asks for the server's key."
+    },
+    "PUBLIC_URL": {
+      "title": "Public URL",
+      "default": "${CLOADY_PRIMARY_URL}",
+      "description": "Used for the media links WAHA sends to your webhooks."
+    }
+  },
+  "icon": "./icon.svg"
+}

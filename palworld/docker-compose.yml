@@ -1,0 +1,33 @@
+services:
+  palworld:
+    image: thijsvanloef/palworld-server-docker:v2.8.1
+    environment:
+      PORT: "8211"
+      QUERY_PORT: "27015"
+      PLAYERS: ${PLAYERS}
+      SERVER_NAME: ${SERVER_NAME}
+      SERVER_DESCRIPTION: ${SERVER_DESCRIPTION}
+      SERVER_PASSWORD: ${SERVER_PASSWORD}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      COMMUNITY: ${COMMUNITY}
+      CROSSPLAY_PLATFORMS: (Steam,Xbox,PS5,Mac)
+      REST_API_ENABLED: "true"
+      RCON_ENABLED: "false"
+      BACKUP_ENABLED: "true"
+      DELETE_OLD_BACKUPS: "true"
+      OLD_BACKUP_DAYS: "7"
+      TZ: UTC
+    ports:
+      - 8211/udp
+      - 27015/udp
+    volumes:
+      - data:/palworld
+    deploy:
+      resources:
+        reservations:
+          cpus: 4
+          memory: 16G
+volumes:
+  data:
+    driver_opts:
+      size: 20Gi

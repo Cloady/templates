@@ -1,0 +1,19 @@
+{
+  "category": "AI & LLM",
+  "name": "New API",
+  "hint": "AI gateway and key manager for models, applications and agents",
+  "version": "1.0.0-rc.52",
+  "envSchema": {
+    "SESSION_SECRET": {
+      "title": "Session secret",
+      "secret": true,
+      "generate": "hex:32"
+    },
+    "TRUSTED_URLS": {
+      "title": "Public URLs",
+      "default": "${CLOADY_PRIMARY_URL}",
+      "description": "Every https address the app is served on, separated by commas. Add each custom domain here, or signing in on it fails."
+    }
+  },
+  "icon": "./icon.png"
+}

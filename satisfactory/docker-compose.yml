@@ -1,0 +1,26 @@
+services:
+  satisfactory:
+    image: robtme/satisfactory-server:v1.10.0
+    environment:
+      MAXPLAYERS: ${MAX_PLAYERS}
+      SERVERNAME: ${SERVER_NAME}
+      SERVERADMINPASSWORD: ${ADMIN_PASSWORD}
+      SERVERPASSWORD: ${SERVER_PASSWORD}
+      BACKUPLIMIT: "5"
+      PUID: "1000"
+      PGID: "1000"
+    ports:
+      - 7777/tcp
+      - 7777/udp
+      - 8888/tcp
+    volumes:
+      - config:/config
+    deploy:
+      resources:
+        reservations:
+          cpus: 2
+          memory: 8G
+volumes:
+  config:
+    driver_opts:
+      size: 25Gi

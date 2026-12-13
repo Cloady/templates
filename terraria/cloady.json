@@ -1,0 +1,58 @@
+{
+  "category": "Game Servers",
+  "name": "Terraria",
+  "hint": "Vanilla Terraria server on an IPv4 address of its own, with the world created on first start",
+  "version": "1.4.6.2",
+  "type": "dedicated",
+  "envSchema": {
+    "WORLD_NAME": {
+      "title": "World name",
+      "default": "World",
+      "description": "Players join with Join via IP, using the app's address and port 7777. Changing the name later starts a new world; the old one stays on the volume and comes back if you change the name back."
+    },
+    "WORLD_SIZE": {
+      "title": "World size",
+      "type": "string",
+      "enum": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "default": "medium",
+      "description": "Used only when the world is created."
+    },
+    "DIFFICULTY": {
+      "title": "Difficulty",
+      "type": "string",
+      "enum": [
+        "classic",
+        "expert",
+        "master",
+        "journey"
+      ],
+      "default": "classic",
+      "description": "Used only when the world is created."
+    },
+    "SEED": {
+      "title": "Seed",
+      "default": "",
+      "description": "Leave empty for a random world. Used only when the world is created."
+    },
+    "MAX_PLAYERS": {
+      "title": "Max players",
+      "type": "number",
+      "default": 8
+    },
+    "SERVER_PASSWORD": {
+      "title": "Server password",
+      "secret": true,
+      "generate": "password:12",
+      "description": "Players type it when joining. Clear it for an open server."
+    },
+    "MOTD": {
+      "title": "Message of the day",
+      "default": "Welcome to a Cloady Terraria server"
+    }
+  },
+  "icon": "./icon.png"
+}

@@ -1,0 +1,33 @@
+services:
+  terraria:
+    image: ryshe/terraria:vanilla-1.4.6.2
+    entrypoint: >-
+      bash -c 'cd /terraria-server; w=/root/.local/share/Terraria/Worlds; mkdir -p "$$w";
+      case "$$WORLD_SIZE" in small) s=1;; large) s=3;; *) s=2;; esac;
+      case "$$DIFFICULTY" in expert) d=1;; master) d=2;; journey) d=3;; *) d=0;; esac;
+      printf "world=%s/%s.wld\nautocreate=%s\nworldname=%s\nseed=%s\ndifficulty=%s\nmaxplayers=%s\nport=7777\npassword=%s\nmotd=%s\nworldpath=%s\nsecure=1\nupnp=0\n" "$$w" "$$WORLD_NAME" "$$s" "$$WORLD_NAME" "$$SEED" "$$d" "$$MAX_PLAYERS" "$$SERVER_PASSWORD" "$$MOTD" "$$w" > /tmp/serverconfig.txt;
+      rm -f /tmp/console; mkfifo /tmp/console;
+      ./TerrariaServer.bin.x86_64 -config /tmp/serverconfig.txt < /tmp/console & p=$$!;
+      exec 3> /tmp/console; trap "echo exit >&3" TERM INT;
+      wait $$p; r=$$?; while kill -0 $$p 2>/dev/null; do wait $$p; r=$$?; done; exit $$r'
+    environment:
+      WORLD_NAME: ${WORLD_NAME}
+      WORLD_SIZE: ${WORLD_SIZE}
+      DIFFICULTY: ${DIFFICULTY}
+      SEED: ${SEED}
+      MAX_PLAYERS: ${MAX_PLAYERS}
+      SERVER_PASSWORD: ${SERVER_PASSWORD}
+      MOTD: ${MOTD}
+    ports:
+      - 7777/tcp
+    volumes:
+      - worlds:/root/.local/share/Terraria/Worlds
+    deploy:
+      resources:
+        reservations:
+          cpus: 1
+          memory: 2G
+volumes:
+  worlds:
+    driver_opts:
+      size: 1Gi

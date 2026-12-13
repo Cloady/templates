@@ -1,0 +1,66 @@
+{
+  "category": "Game Servers",
+  "name": "Project Zomboid",
+  "hint": "Project Zomboid (Build 42) server on an IPv4 address of its own",
+  "version": "42.23",
+  "type": "dedicated",
+  "envSchema": {
+    "SERVER_NAME": {
+      "title": "Server name",
+      "default": "A Cloady Project Zomboid server",
+      "description": "Players join with the app's address and port 16261."
+    },
+    "SERVER_PASSWORD": {
+      "title": "Server password",
+      "secret": true,
+      "generate": "password:12",
+      "description": "Players type it when joining. Clear it for an open server."
+    },
+    "ADMIN_PASSWORD": {
+      "title": "Admin password",
+      "secret": true,
+      "generate": "password:16",
+      "description": "Join with the username admin and this password to administer the server."
+    },
+    "WORLD_NAME": {
+      "title": "World name",
+      "default": "servertest",
+      "description": "Names the save and its settings files, like servertest.ini. Changing it starts a new world; the old one comes back if you change it back. Letters and digits only."
+    },
+    "PRESET": {
+      "title": "Sandbox preset",
+      "type": "string",
+      "enum": [
+        "Apocalypse",
+        "Extinction",
+        "Outbreak",
+        "Rising",
+        "SixMonthsLater"
+      ],
+      "default": "Apocalypse",
+      "description": "Used only when the world is created."
+    },
+    "PUBLIC": {
+      "title": "List in public servers",
+      "type": "boolean",
+      "default": false,
+      "description": "Shows the server in the game's public server browser."
+    },
+    "MEMORY": {
+      "title": "Java memory",
+      "default": "4096m",
+      "description": "The server's Java heap. Keep it about 2 GB below the app's memory, and raise both together."
+    },
+    "WORKSHOP_IDS": {
+      "title": "Workshop items",
+      "default": "",
+      "description": "Steam Workshop IDs to install, separated by semicolons. This list replaces the server's own on every start."
+    },
+    "MOD_IDS": {
+      "title": "Mods",
+      "default": "",
+      "description": "Mod IDs to load, separated by semicolons, each with a backslash in front as Build 42 expects, like \\MyMod. This list replaces the server's own on every start."
+    }
+  },
+  "icon": "./icon.png"
+}

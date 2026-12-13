@@ -1,0 +1,32 @@
+{
+  "category": "Game Servers",
+  "name": "Satisfactory",
+  "hint": "Satisfactory dedicated server on an IPv4 address of its own, claimed for you on first start",
+  "version": "1.10.0",
+  "type": "dedicated",
+  "envSchema": {
+    "SERVER_NAME": {
+      "title": "Server name",
+      "default": "A Cloady Satisfactory server",
+      "description": "Players add the server in the Server Manager with the app's address and port 7777. The first start downloads the game, about 8 GB, and claims the server with these settings; after that, change the name and passwords in the game."
+    },
+    "ADMIN_PASSWORD": {
+      "title": "Admin password",
+      "secret": true,
+      "generate": "password:16",
+      "description": "Signs you in as the server's admin in the Server Manager."
+    },
+    "SERVER_PASSWORD": {
+      "title": "Server password",
+      "secret": true,
+      "generate": "password:12",
+      "description": "Players type it when joining. Clear it for an open server."
+    },
+    "MAX_PLAYERS": {
+      "title": "Max players",
+      "type": "number",
+      "default": 4
+    }
+  },
+  "icon": "./icon.png"
+}
