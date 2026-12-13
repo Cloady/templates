@@ -1,6 +1,7 @@
 services:
   openlist:
     image: openlistteam/openlist:v4.2.10
+    user: "0:0"
     environment:
       UMASK: "022"
       OPENLIST_ADMIN_PASSWORD: ${OPENLIST_ADMIN_PASSWORD}
