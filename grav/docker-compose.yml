@@ -1,6 +1,6 @@
 services:
   grav:
-    image: lscr.io/linuxserver/grav:2.2.40
+    image: lscr.io/linuxserver/grav:2.2.44
     environment:
       TZ: ${TZ}
       PGID: "1000"
