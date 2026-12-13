@@ -1,6 +1,6 @@
 services:
   transmission:
-    image: lscr.io/linuxserver/transmission:4.1.4
+    image: lscr.io/linuxserver/transmission:4.1.5
     environment:
       TZ: ${TZ}
       PASS: ${TRANSMISSION_PASSWORD}
