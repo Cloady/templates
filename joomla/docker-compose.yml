@@ -1,6 +1,6 @@
 services:
   joomla:
-    image: joomla:6.2.0-php8.4-apache
+    image: joomla:6.2.2-php8.4-apache
     environment:
       JOOMLA_DB_HOST: mariadb
       JOOMLA_DB_NAME: joomla
@@ -23,7 +23,7 @@ services:
           cpus: 0.25
           memory: 512M
   mariadb:
-    image: mariadb:12.3.3
+    image: mariadb:12.3.4
     environment:
       MARIADB_DATABASE: joomla
       MARIADB_USER: joomla
