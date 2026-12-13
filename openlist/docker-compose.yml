@@ -1,0 +1,19 @@
+services:
+  openlist:
+    image: openlistteam/openlist:v4.2.10
+    environment:
+      UMASK: "022"
+      OPENLIST_ADMIN_PASSWORD: ${OPENLIST_ADMIN_PASSWORD}
+    ports:
+      - 5244
+    volumes:
+      - data:/opt/openlist/data
+    deploy:
+      resources:
+        reservations:
+          cpus: 0.1
+          memory: 256M
+volumes:
+  data:
+    driver_opts:
+      size: 2Gi

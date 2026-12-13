@@ -1,0 +1,15 @@
+{
+  "category": "Storage",
+  "name": "OpenList",
+  "hint": "File list for cloud drives and local storage, with WebDAV",
+  "version": "4.2.10",
+  "envSchema": {
+    "OPENLIST_ADMIN_PASSWORD": {
+      "title": "Admin password",
+      "secret": true,
+      "generate": "password:24",
+      "description": "Sign in as admin with this password. OpenList uses it only when it starts with an empty volume; change it later in its own settings."
+    }
+  },
+  "icon": "./icon.svg"
+}

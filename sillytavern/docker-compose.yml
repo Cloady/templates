@@ -1,0 +1,35 @@
+services:
+  sillytavern:
+    image: ghcr.io/sillytavern/sillytavern:1.19.1
+    environment:
+      NODE_ENV: production
+      SILLYTAVERN_LISTEN: "true"
+      SILLYTAVERN_WHITELISTMODE: "false"
+      SILLYTAVERN_BASICAUTHMODE: "true"
+      SILLYTAVERN_BASICAUTHUSER_USERNAME: ${ST_USERNAME}
+      SILLYTAVERN_BASICAUTHUSER_PASSWORD: ${ST_PASSWORD}
+    ports:
+      - 8000
+    volumes:
+      - config:/home/node/app/config
+      - data:/home/node/app/data
+      - plugins:/home/node/app/plugins
+      - extensions:/home/node/app/public/scripts/extensions/third-party
+    deploy:
+      resources:
+        reservations:
+          cpus: 0.25
+          memory: 1G
+volumes:
+  config:
+    driver_opts:
+      size: 256Mi
+  data:
+    driver_opts:
+      size: 2Gi
+  plugins:
+    driver_opts:
+      size: 256Mi
+  extensions:
+    driver_opts:
+      size: 256Mi

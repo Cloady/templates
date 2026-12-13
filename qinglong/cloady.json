@@ -1,0 +1,7 @@
+{
+  "category": "Automation",
+  "name": "Qinglong",
+  "hint": "Scheduled task panel for Python, Node.js and shell scripts",
+  "version": "2.24.0",
+  "icon": "./icon.svg"
+}

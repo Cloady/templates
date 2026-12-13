@@ -1,0 +1,15 @@
+{
+  "category": "AI & LLM",
+  "name": "OpenCode",
+  "hint": "Open-source AI coding agent in your browser",
+  "version": "2.5.1",
+  "envSchema": {
+    "OPENCODE_PASSWORD": {
+      "title": "Password",
+      "secret": true,
+      "generate": "password:24",
+      "description": "Sign in as opencode with this password. Anyone who signs in can run commands in the container, so keep it private. Add your AI provider's key from OpenCode's own settings; projects live in /workspace."
+    }
+  },
+  "icon": "./icon.svg"
+}

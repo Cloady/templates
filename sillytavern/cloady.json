@@ -1,0 +1,19 @@
+{
+  "category": "AI & LLM",
+  "name": "SillyTavern",
+  "hint": "Chat and roleplay frontend for any LLM API",
+  "version": "1.19.1",
+  "envSchema": {
+    "ST_USERNAME": {
+      "title": "Username",
+      "default": "admin",
+      "description": "SillyTavern asks for this name and the password below before it opens."
+    },
+    "ST_PASSWORD": {
+      "title": "Password",
+      "secret": true,
+      "generate": "password:24"
+    }
+  },
+  "icon": "./icon.png"
+}

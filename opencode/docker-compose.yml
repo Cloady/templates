@@ -1,0 +1,30 @@
+services:
+  opencode:
+    image: ghcr.io/anomalyco/opencode:2.5.1
+    entrypoint:
+      - /bin/sh
+      - -c
+      - apk add --no-cache git openssh-client ripgrep > /dev/null 2>&1; mkdir -p /workspace && cd /workspace && exec opencode serve --hostname 0.0.0.0 --port 4096
+    environment:
+      OPENCODE_PASSWORD: ${OPENCODE_PASSWORD}
+    ports:
+      - 4096
+    volumes:
+      - workspace:/workspace
+      - data:/root/.local/share/opencode
+      - config:/root/.config/opencode
+    deploy:
+      resources:
+        reservations:
+          cpus: 0.25
+          memory: 1G
+volumes:
+  workspace:
+    driver_opts:
+      size: 2Gi
+  data:
+    driver_opts:
+      size: 1Gi
+  config:
+    driver_opts:
+      size: 256Mi

@@ -1,0 +1,16 @@
+services:
+  qinglong:
+    image: whyour/qinglong:2.24.0
+    ports:
+      - 5700
+    volumes:
+      - data:/ql/data
+    deploy:
+      resources:
+        reservations:
+          cpus: 0.25
+          memory: 512M
+volumes:
+  data:
+    driver_opts:
+      size: 2Gi
