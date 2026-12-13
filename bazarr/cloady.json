@@ -1,6 +1,6 @@
 {
   "category": "Media",
-  "version": "1.6.2",
+  "version": "1.6.3",
   "envSchema": {
     "TZ": {
       "title": "Timezone",
