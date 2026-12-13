@@ -1,6 +1,6 @@
 {
   "category": "Media",
-  "version": "1.9.6",
+  "version": "1.9.8",
   "envSchema": {
     "FIRESHARE_PASSWORD": {
       "title": "Fireshare password",
