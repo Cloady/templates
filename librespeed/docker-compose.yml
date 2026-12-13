@@ -1,6 +1,6 @@
 services:
   librespeed:
-    image: lscr.io/linuxserver/librespeed:6.3.1
+    image: lscr.io/linuxserver/librespeed:6.3.2
     environment:
       TZ: ${TZ}
       PGID: "1000"
