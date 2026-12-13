@@ -1,6 +1,6 @@
 {
   "category": "Developer Tools",
-  "version": "19.6.2",
+  "version": "19.6.3",
   "envSchema": {
     "PUBLIC_URL": {
       "default": "${CLOADY_PRIMARY_URL}"
