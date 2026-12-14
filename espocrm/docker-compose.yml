@@ -1,6 +1,6 @@
 services:
   espocrm:
-    image: espocrm/espocrm:10.1.5
+    image: espocrm/espocrm:10.1.6
     environment:
       ESPOCRM_DATABASE_HOST: espocrm-db
       ESPOCRM_DATABASE_NAME: espocrm
