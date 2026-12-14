@@ -2,7 +2,7 @@
   "category": "Productivity",
   "name": "EspoCRM",
   "hint": "CRM for leads, contacts, opportunities and email",
-  "version": "10.1.5",
+  "version": "10.1.6",
   "envSchema": {
     "ADMIN_PASSWORD": {
       "title": "Admin password",
