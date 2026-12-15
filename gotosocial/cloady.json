@@ -1,6 +1,6 @@
 {
   "category": "Communication",
-  "version": "0.22.3",
+  "version": "0.22.6",
   "envSchema": {
     "GTS_SMTP_FROM": {
       "title": "SMTP From Address"
