@@ -1,6 +1,6 @@
 services:
   virtualtabletop:
-    image: arnoldsmith86/virtualtabletop@sha256:2a8eee7dbd029193baca0e7b63731f9851fffed7847d87a46d24fe09ceddce57
+    image: arnoldsmith86/virtualtabletop@sha256:1f0dd8a0cca0d1bad47ab413070f09c7d182d8f33a2bba9cbff55caee1f8b46e
     environment:
       SERVERNAME: ${SERVER_NAME}
       EXTERNALURL: https://${PUBLIC_HOST}
