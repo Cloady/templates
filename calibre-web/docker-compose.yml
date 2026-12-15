@@ -1,6 +1,6 @@
 services:
   calibre-web:
-    image: lscr.io/linuxserver/calibre-web:0.6.27
+    image: lscr.io/linuxserver/calibre-web:0.6.28
     environment:
       TZ: ${TZ}
       PGID: "1000"
