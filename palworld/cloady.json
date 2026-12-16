@@ -2,7 +2,7 @@
   "category": "Game Servers",
   "name": "Palworld",
   "hint": "Palworld dedicated server on an IPv4 address of its own, with nightly save backups",
-  "version": "2.8.1",
+  "version": "2.8.2",
   "type": "dedicated",
   "envSchema": {
     "SERVER_NAME": {
