@@ -1,6 +1,6 @@
 {
   "category": "Storage",
-  "version": "35.0.3",
+  "version": "35.0.4",
   "envSchema": {
     "ADMIN_USER": {
       "title": "Admin username",
