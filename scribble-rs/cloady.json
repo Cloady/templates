@@ -2,7 +2,7 @@
   "category": "Game Servers",
   "name": "Scribble.rs",
   "hint": "Multiplayer draw-and-guess game, played in the browser",
-  "version": "0.9.14",
+  "version": "0.9.15",
   "envSchema": {
     "LANGUAGE": {
       "enum": [
