@@ -1,6 +1,6 @@
 services:
   scribble-rs:
-    image: biosmarcel/scribble.rs:v0.9.14
+    image: biosmarcel/scribble.rs:v0.9.15
     environment:
       LOBBY_SETTING_DEFAULTS_LANGUAGE: ${LANGUAGE}
       LOBBY_SETTING_DEFAULTS_CLIENTS_PER_IP_LIMIT: "24"
