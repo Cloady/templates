@@ -1,0 +1,24 @@
+{
+  "category": "Backends",
+  "name": "PostGraphile",
+  "hint": "Instant GraphQL API from your Postgres schema",
+  "version": "4.14.1",
+  "envSchema": {
+    "POSTGRES_PASSWORD": {
+      "title": "Database password",
+      "secret": true,
+      "generate": "password:24"
+    },
+    "POSTGRAPHILE_SCHEMA": {
+      "title": "Schemas",
+      "description": "The Postgres schemas served as GraphQL, separated by commas. Tables and functions you add there appear in the API without a restart.",
+      "default": "public"
+    },
+    "POSTGRAPHILE_OPTIONS": {
+      "title": "Extra options",
+      "description": "Added to PostGraphile's command line, for example --cors, or --jwt-secret and --default-role to run requests as Postgres roles. Without them, anyone with the address can read and change the tables it serves.",
+      "default": ""
+    }
+  },
+  "icon": "./icon.svg"
+}

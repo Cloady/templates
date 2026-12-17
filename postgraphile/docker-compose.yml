@@ -1,0 +1,41 @@
+services:
+  postgraphile:
+    image: graphile/postgraphile:4.14.1
+    command: --schema ${POSTGRAPHILE_SCHEMA:-public} --host 0.0.0.0 --port 5000 --graphiql / --enhance-graphiql --watch --dynamic-json --retry-on-init-fail ${POSTGRAPHILE_OPTIONS:-}
+    environment:
+      DATABASE_URL: postgres://postgraphile:${POSTGRES_PASSWORD}@postgres:5432/postgraphile
+    ports:
+      - 5000
+    depends_on:
+      postgres:
+        condition: service_healthy
+    deploy:
+      resources:
+        reservations:
+          cpus: 0.25
+          memory: 512M
+  postgres:
+    image: postgres:18.7-alpine
+    environment:
+      POSTGRES_DB: postgraphile
+      POSTGRES_USER: postgraphile
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    expose:
+      - 5432
+    volumes:
+      - db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "localhost", "-U", "postgraphile", "-d", "postgraphile"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    deploy:
+      resources:
+        reservations:
+          cpus: 0.25
+          memory: 256M
+volumes:
+  db:
+    driver_opts:
+      size: 2Gi

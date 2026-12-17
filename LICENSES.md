@@ -26,3 +26,5 @@ trademarks of their owners.
 
 The icons in `terraria`, `palworld`, `satisfactory` and `project-zomboid` come from Dashboard Icons
 (https://github.com/homarr-labs/dashboard-icons, Apache License 2.0); the logos remain trademarks of their owners.
+
+The icon in `postgraphile` is the project's own logo (https://github.com/graphile/crystal, MIT); it remains a trademark of its owner.
