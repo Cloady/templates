@@ -1,6 +1,6 @@
 services:
   crafty:
-    image: registry.gitlab.com/crafty-controller/crafty-4:4.11.1
+    image: registry.gitlab.com/crafty-controller/crafty-4:4.11.2
     environment:
       TZ: ${TZ}
     ports:
