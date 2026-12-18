@@ -1,6 +1,6 @@
 services:
   9router:
-    image: decolua/9router:0.6.1
+    image: decolua/9router:0.6.3
     environment:
       DATA_DIR: /app/data
       PORT: "20128"
