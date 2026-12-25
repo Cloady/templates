@@ -1,6 +1,6 @@
 {
   "category": "CMS & Websites",
-  "version": "0.98.1",
+  "version": "0.98.2",
   "envSchema": {
     "APP_PROTOCOL": {
       "default": "https"
