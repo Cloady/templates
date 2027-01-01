@@ -1,6 +1,6 @@
 {
   "category": "Databases",
-  "version": "6.3.3",
+  "version": "6.3.4",
   "envSchema": {
     "TZ": {
       "title": "Timezone",
