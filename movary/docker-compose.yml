@@ -1,6 +1,6 @@
 services:
   movary:
-    image: leepeuker/movary:0.84.1
+    image: leepeuker/movary:0.84.2
     environment:
       TIMEZONE: ${TZ}
       TMDB_API_KEY: ${MOVARY_TMDB_API_KEY}
