@@ -1,6 +1,6 @@
 services:
   hytale:
-    image: indifferentbroccoli/hytale-server-docker:v1.0.6
+    image: indifferentbroccoli/hytale-server-docker:v1.0.7
     environment:
       AUTH_MODE: ${AUTH_MODE}
       MAX_MEMORY: ${MAX_MEMORY}
